@@ -1,4 +1,4 @@
-plugins j
+plugins {
     id 'java'
 }
 
